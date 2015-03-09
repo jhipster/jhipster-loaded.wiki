@@ -89,6 +89,7 @@ Create Run/Debug configuration for your application. Select main class Applicati
 -DhotReload.package.domain=com.myapp.domain
 -DhotReload.package.restdto=com.myapp.web.rest
 -DhotReload.watchdir[0]=/opt/work/workspaces/myapp/build/classes/main
+-Dserver.port=8090
 ```
 
 please replace relevant paths to match location of your project and location of jar files
