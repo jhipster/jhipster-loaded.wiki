@@ -75,7 +75,10 @@ bootRun {
 
 # IntelliJ
 
-Create Run/Debug configuration with following VM options:
+Create Run/Debug configuration for your application. Select main class Application.
+
+* Set 'Working directory' to '$MODULE_DIR$'
+* Set following VM options:
 
 ```
 -noverify
