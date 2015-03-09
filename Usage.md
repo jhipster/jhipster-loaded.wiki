@@ -93,3 +93,5 @@ Create Run/Debug configuration for your application. Select main class Applicati
 ```
 
 please replace relevant paths to match location of your project and location of jar files
+
+note: spring boot port is set to 8090
