@@ -60,9 +60,9 @@ bootRun {
 
     // BEGIN jhipster properties:
     systemProperty "hotReload.enabled", true
-    systemProperty "hotReload.package.project", "com.penelope"
-    systemProperty "hotReload.package.domain", "com.penelope.domain"
-    systemProperty "hotReload.package.restdto", "com.penelope.web.rest"
+    systemProperty "hotReload.package.project", "com.myapp"
+    systemProperty "hotReload.package.domain", "com.myapp.domain"
+    systemProperty "hotReload.package.restdto", "com.myapp.web.rest"
     systemProperty "hotReload.watchdir[0]", "$buildDir/classes/main/"
     // END jhipster properties:
     systemProperty 'spring.profiles.active', 'dev'
@@ -88,4 +88,4 @@ Create Run/Debug configuration with following VM options:
 -DhotReload.watchdir[0]=/opt/work/workspaces/myapp/build/classes/main
 ```
 
-of course replace relevant paths to match location of your project
+please replace relevant paths to match location of your project
