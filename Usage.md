@@ -88,4 +88,4 @@ Create Run/Debug configuration with following VM options:
 -DhotReload.watchdir[0]=/opt/work/workspaces/myapp/build/classes/main
 ```
 
-please replace relevant paths to match location of your project
+please replace relevant paths to match location of your project and location of jar files
